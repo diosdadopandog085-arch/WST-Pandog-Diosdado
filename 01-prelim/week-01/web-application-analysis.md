@@ -5,7 +5,7 @@
 | **Subject** | Web Systems and Technologies |
 | **Activity** | Hands-on Activity 1 (Prelim, Week 1) |
 | **Application Analyzed** | Google Classroom |
-| **Student** | [YOUR FULL NAME] |
+| **Student** | Diosdado Pandog |
 
 ---
 
