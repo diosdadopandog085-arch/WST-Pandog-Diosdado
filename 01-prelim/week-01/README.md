@@ -40,9 +40,9 @@
 
 | Field | Details |
 | --- | --- |
-| **Student Name** | [YOUR FULL NAME] |
-| **Course and Section** | [YOUR SECTION] |
-| **GitHub Username** | [YOUR GITHUB USERNAME] |
+| **Student Name** | Diosdado Pandog |
+| **Course and Section** | BSIT 3 |
+| **GitHub Username** | [diosdadopandog085-arch] |
 
 ---
 
